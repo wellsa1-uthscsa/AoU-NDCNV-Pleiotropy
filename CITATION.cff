@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript or preprint when using this repository."
+title: "Pleiotropic and Distributed Neuropsychiatric Effects of Neurodevelopmental Copy Number Variants in the All of Us Biobank"
+type: software
+authors:
+  - family-names: Wells
+    given-names: Anne Marie
+  - family-names: Wang
+    given-names: Lucas S.
+  - family-names: Zhao
+    given-names: Feiyang
+  - family-names: Seshadri
+    given-names: Sudha
+  - family-names: Cavazos
+    given-names: Jose
+  - family-names: Ruiz
+    given-names: Agustin

@@ -1,0 +1,17 @@
+# Never commit controlled or generated workspace outputs.
+.ipynb_checkpoints/
+__pycache__/
+.env
+*.mt/
+*.ht/
+*.parquet
+*.vcf*
+*.zip
+**/df_model_base.csv
+**/person_phenotype_df.csv
+**/condition_flag_long_df.csv
+**/df_nd_locus_exposure_long.csv
+**/part5_*support*.tsv
+**/outputs/
+**/exports/
+**/checkpoints/
