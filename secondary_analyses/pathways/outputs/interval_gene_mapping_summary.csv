@@ -1,0 +1,5 @@
+analysis,n_genes,n_intervals_with_gene_hits
+ND_strict,1150,52
+CTRL_strict,3632,461
+ND_pad100kb,1229,52
+CTRL_pad100kb,4014,470
