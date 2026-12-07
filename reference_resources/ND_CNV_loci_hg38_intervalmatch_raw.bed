@@ -1,0 +1,51 @@
+chr1	898702	6229913	1p36 (GABRD) del/dup	0	.
+chr1	145686998	146048495	TAR del/dup	0	.
+chr1	147105903	147917509	1q21.1 del/dup	0	.
+chr10	50348995	51509503	10q11.21q11.23 del/dup	0	.
+chr10	82794502	84537954	10q23 (NRG3, GRID1) del/dup	0	.
+chr11	43873249	46130899	Potocki-Shaffer syndrome (EXT2) del/dup	0	.
+chr13	24635448	25592788	13q12.12 del/dup	0	.
+chr13	30336887	30830135	13q12 (CRYL1) del/dup	0	.
+chr13	93216528	94408020	13q31.3 (GPC6) dup	0	.
+chr15	22782169	23040134	15q11.2 BP1-BP2 del/dup	0	.
+chr15	23465364	28134728	Prader-Willi syndrome/Angelman syndrome (PWS/AS) del/dup	0	.
+chr15	28917240	30083764	15q11q13 BP3-BP4 (APBA2, TJP1) del/dup	0	.
+chr15	28917240	32170575	15q11q13 BP3-BP5 del/dup	0	.
+chr15	30788441	32170575	15q13.3 BP4-BP5 del/dup	0	.
+chr15	75339445	75680568	15q24 del/dup	0	.
+chr15	84260060	85181753	15q25 del/dup	0	.
+chr16	3725053	3880713	Rubinstein-Taybi (CREBBP) del/dup	0	.
+chr16	15417853	16198408	16p13.11 del/dup	0	.
+chr16	16700000	28500000	16p12.1 (520kb) del/dup	0	.
+chr16	21200000	35300000	16p12.2-p11.2 (7.1-8.7Mb) del/dup	0	.
+chr16	28500000	35300000	16p11.2 (593kb) del/dup	0	.
+chr16	28811313	29035178	16p11.2 distal (220kb) del/dup	0	.
+chr17	1311836	1368660	17p13.3 (YWHAE) del/dup	0	.
+chr17	2593182	2685615	17p13.3 (PAFAH1B1) del/dup	0	.
+chr17	14238069	15523647	17p12 (PMP22) Hereditary Neuropathy with Pressure Palsies (HNPP) del/dup	0	.
+chr17	16909456	20307704	Smith-Magenis syndrome del/dup	0	.
+chr17	27400000	33500000	17q11.2 (NF1) del/dup	0	.
+chr17	36460089	37857812	Renal cysts and diabetes syndrome (RCAD) del/dup	0	.
+chr17	45627799	46087514	17q21.31 del/dup	0	.
+chr17	60035640	62198448	17q23.1q23.2 del/dup	0	.
+chr2	1789112	2331275	2p25.3 (MYT1L) del	0	.
+chr2	47500000	52600000	NRXN1 del	0	.
+chr2	96073263	97005692	2q11.2 (LMAN2L, ARID5A) del/dup	0	.
+chr2	110104530	110228181	2q13 (NPHP1) del/dup	0	.
+chr2	130719935	131172120	2q21.1 del/dup	0	.
+chr2	239048167	239401649	2q37 (HDAC4) del/dup	0	.
+chr22	18924717	21111383	22q11.2 del/dup	0	.
+chr22	21562827	23306924	22q11.2 distal del/dup	0	.
+chr22	50674641	50733212	SHANK3 del/dup	0	.
+chr3	192600000	198295559	3q29 del/dup	0	.
+chr4	0	4500000	Wolf-Hirschhorn del/dup	0	.
+chr5	176301975	177620792	Sotos syndrome del/dup	0	.
+chr6	97853775	102580597	6q16 (SIM1) del/dup	0	.
+chr7	72700000	77900000	Williams-Beuren syndrome (WBS) del/dup	0	.
+chr7	73247355	74727974	7q11.23 distal (1.2-Mb) del/dup	0	.
+chr7	158082353	158591823	7q36.3 (VIPR2) del/dup	0	.
+chr8	7411296	11961807	8p23.1 del	0	.
+chr8	8242532	11907120	8p23.1 dup	0	.
+chr8	99580205	101547228	8q22.2 del	0	.
+chr9	204089	318901	9p24.3 del/dup	0	.
+chr9	132386552	138059695	9q34 (EHMT1) del/dup	0	.

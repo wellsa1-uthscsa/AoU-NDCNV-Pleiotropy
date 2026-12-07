@@ -1,0 +1,63 @@
+phenotype_name,display_name,OMOP_concept_id,n_participants,data_source,clinical_level,rdoc_primary,rdoc_secondary,group1,variable_type
+schizophrenia,Schizophrenia,435783,5811,EHR,syndrome,COG,SOC,psychosis_thought_SMI,binary
+paranoid_schizophrenia,Paranoid Schizophrenia,433450,1710,EHR,syndrome,COG,COG,psychosis_thought_SMI,binary
+reactive_psychosis,reactive psychoses,435237,967,EHR,syndrome,COG,NV,psychosis_thought_SMI,binary
+schizoaffective,Schizoaffective Disorder,4286201,4365,EHR,syndrome,COG,PV,psychosis_thought_SMI,binary
+psychotic_disorder,Psychotic Disorder (Broad),436073,13119,EHR,syndrome,COG,COG,psychosis_thought_SMI,binary
+hallucinations,Hallucinations (broad),433031,5088,EHR,symptom,COG,COG,psychosis_thought_SMI,binary
+delusions,delusional disorder (broad),432590,2537,EHR,symptom,COG,COG,psychosis_thought_SMI,binary
+disturbance_thinking,disturbance in thinking (broad),4131797,14251,EHR,symptom,COG,COG,psychosis_thought_SMI,binary
+numbness,numbness,4185563,3177,EHR,symptom,COG,COG,psychosis_thought_SMI,binary
+autism,Autism Spectrum Disorder,439776,1050,EHR,syndrome,SOC,COG,neurodevelopmental,binary
+intellectual_disability,Intellectual Disability,40277917,1155,EHR,syndrome,COG,COG,neurodevelopmental,binary
+developmental_delay,Developmental Delay,436077,713,EHR,syndrome,COG,COG,neurodevelopmental,binary
+developmental_disorder,developmental mental disorder,4043545,17120,EHR,syndrome,COG,COG,neurodevelopmental,binary
+adhd,ADHD,438409,13756,EHR,syndrome,COG,ARO,neurodevelopmental,binary
+dyslexia_speech,dyslexia and/or speech dysfunction,4024717,4860,EHR,symptom,COG,SOC,neurodevelopmental,binary
+cerebral_palsy,cerebral palsy (broad),4134120,556,EHR,syndrome,SM,COG,neurodevelopmental,binary
+tic_disorder,tic disorder,381839,610,EHR,symptom,SM,COG,neurodevelopmental,binary
+Tourette_syndrome,Tourette's syndrome,379782,204,EHR,syndrome,SM,COG,neurodevelopmental,binary
+major_depression,Depressive Disorder (broad),440383,112614,EHR,syndrome,NV,NV,mood_valence,binary
+mood_disorder,mood disorder (broad),444100,120748,EHR,syndrome,NV,PV,mood_valence,binary
+anxiety_disorder,Anxiety (broad),441542,122584,EHR,symptom,NV,NV,mood_valence,binary
+panic_disorder,Panic Disorder (broad),436074,14369,EHR,symptom,NV,NV,mood_valence,binary
+ptsd,posttraumatic stress disorder (broad),436676,21549,EHR,syndrome,NV,NV,mood_valence,binary
+harmful_thoughts,harmful thoughts,4037303,13413,EHR,symptom,NV,NV,mood_valence,binary
+violent_thoughts,thoughts of violence,4115019,1788,EHR,symptom,NV,NV,mood_valence,binary
+suicidal_thoughts,suicidal thoughts (broad),4273391,13411,EHR,symptom,NV,NV,mood_valence,binary
+irritability_anger,irritability and anger,4168681,1727,EHR,symptom,NV,NV,mood_valence,binary
+agitation,feeling agitated,4086746,80,EHR,symptom,NV,NV,mood_valence,binary
+bipolar_disorder1,Bipolar I Disorder,432876,5972,EHR,syndrome,PV,NV,mood_valence,binary
+bipolar_disorder2,Bipolar II Disorder,4307956,2838,EHR,syndrome,PV,NV,mood_valence,binary
+mania,mania (broad),4333677,914,EHR,symptom,PV,PV,mood_valence,binary
+anhedonia,anhedonia,4102935,217,EHR,symptom,PV,PV,mood_valence,binary
+impulse_control,impulse control disorder,433752,2994,EHR,syndrome,PV,PV,mood_valence,binary
+substance_use,psychoactive substance use disorder,4004672,43210,EHR,syndrome,PV,PV,mood_valence,binary
+ocd,obsessive-compulsive disorder,440374,2857,EHR,syndrome,COG,NV,compulsivity_behavioral,binary
+repetitious_behavior,repetitious behavior,4312369,515,EHR,symptom,COG,COG,compulsivity_behavioral,binary
+disruptive_behavior,disruptive behavior disorder,437259,8252,EHR,syndrome,COG,NV,compulsivity_behavioral,binary
+personality_disorder,personality disorder (broad),441838,8667,EHR,syndrome,SOC,NV,compulsivity_behavioral,binary
+memory_impairment,memory impairment (broad),4304008,18760,EHR,syndrome,COG,COG,cognitive_impairment,binary
+amnesia,amnesia (broad),439147,18637,EHR,symptom,COG,COG,cognitive_impairment,binary
+delirium,delirium,373995,3973,EHR,symptom,COG,ARO,cognitive_impairment,binary
+confusional_state,confusional state,381273,4130,EHR,symptom,COG,COG,cognitive_impairment,binary
+disorientated,disorientated (broad),4268911,6785,EHR,symptom,COG,COG,cognitive_impairment,binary
+aphasia,aphasia (broad),440424,3969,EHR,symptom,COG,COG,cognitive_impairment,binary
+hypersomnia,hypersomnia (broad),438134,20187,EHR,syndrome,ARO,ARO,arousal_sleep_energy,binary
+insomnia,insomnia (broad),436962,56381,EHR,syndrome,ARO,ARO,arousal_sleep_energy,binary
+dyssomnia,dyssomnia (broad),435657,69131,EHR,syndrome,ARO,ARO,arousal_sleep_energy,binary
+sleep-wake_cycle,disorder of sleep-wake cycle (broad),435786,3034,EHR,syndrome,ARO,ARO,arousal_sleep_energy,binary
+narcolepsy,narcolepsy (broad),436100,1239,EHR,syndrome,ARO,ARO,arousal_sleep_energy,binary
+sleep_apnea,sleep apnea,313459,67860,EHR,syndrome,ARO,ARO,arousal_sleep_energy,binary
+chronic_fatigue,chronic fatigue syndrome,432738,12913,EHR,syndrome,ARO,ARO,arousal_sleep_energy,binary
+epilepsy,Epilepsy,380378,11708,EHR,symptom,SM,SM,neurologic_sensorimotor,binary
+ataxia,ataxia (broad),437584,3761,EHR,symptom,SM,SM,neurologic_sensorimotor,binary
+tremor,tremor (broad),443782,11664,EHR,symptom,SM,SM,neurologic_sensorimotor,binary
+headache_disorder,headache disorder (broad),375527,61202,EHR,symptom,SM,SM,neurologic_sensorimotor,binary
+migraine,migraine (broad),318736,49861,EHR,symptom,SM,SM,neurologic_sensorimotor,binary
+dizziness_giddiness,dizziness and giddiness (broad),433316,75398,EHR,symptom,SM,SM,neurologic_sensorimotor,binary
+neuralgia,neuralgia (broad),373852,48131,EHR,symptom,SM,SM,neurologic_sensorimotor,binary
+neurosis,"neurosis (DID, DDS)",444243,11494,EHR,syndrome,PV,COG,dissociative_psychosomatic,binary
+somatoform_disorder,somatoform disorder (broad),435784,5440,EHR,syndrome,NV,NV,dissociative_psychosomatic,binary
+psychosomatic_factor,psychosomatic factor in physical condition (broad),4094235,10331,EHR,syndrome,NV,NV,dissociative_psychosomatic,binary
+eating_disorder,eating disorder (broad),439002,4806,EHR,syndrome,PV,NV,dissociative_psychosomatic,binary
